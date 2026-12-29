@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Кристалл Мастер</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c121b;
+      --card: #151e2c;
+      --border: #c69a4b55;
+      --text: #e9e4d7;
+      --muted: #9aa7b8;
+      --gold: #f5d488;
+      --mint: #5de0bd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172836, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.62;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 24px; color: var(--gold); }
+    h2 { margin: 22px 0 8px; font-size: 17px; color: var(--mint); }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .lang-btn {
+      background: #1d283a;
+      color: var(--gold);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .hidden { display: none; }
+    a { color: var(--mint); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="ru">
+      <div class="top">
+        <h1>Политика конфиденциальности</h1>
+        <button class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+      <div class="meta">Приложение: «Кристалл Мастер» (<code>ru.crystalmaster.game</code>) · Разработчик: Poison Apple · Обновлено: 29.12.2026</div>
+      <p>Настоящая политика конфиденциальности объясняет, какие данные обрабатываются при использовании мобильной игры «Кристалл Мастер», с какими целями и как вы можете управлять ими.</p>
+      <h2>1. Игровой прогресс (локальное хранение)</h2>
+      <p>Игра работает офлайн и не требует регистрации. Монеты, алмазы, пройденные уровни, трофеи, покупки за игровую валюту и настройки сохраняются исключительно локально на вашем устройстве и хранятся до сброса прогресса или удаления приложения.</p>
+      <h2>2. Аналитика и диагностика сбоев (Yandex AppMetrica)</h2>
+      <p>Для улучшения баланса уровней и стабильности приложения используется SDK <strong>Yandex AppMetrica</strong>. Передаются обезличенные события геймплея (старт/завершение уровня, использование бустеров, взаимодействие с рекламой), технические данные о сбоях (краши, ANR) и технические идентификаторы устройства. Сроки хранения и правила обработки: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">yandex.ru/legal/confidential</a>.</p>
+      <h2>3. Реклама (Яндекс Рекламная Сеть / РСЯ)</h2>
+      <p>Бесплатная версия игры (возрастной рейтинг <strong>12+</strong>) использует <strong>Yandex Mobile Ads (РСЯ)</strong>. Видеореклама с вознаграждением запускается только по нажатию игрока. Межстраничная реклама показывается редко, строго между завершёнными уровнями. При показе рекламы SDK Яндекса может обрабатывать рекламный идентификатор устройства (Advertising ID) и технические параметры сети для показа релевантных объявлений и защиты от фрода. Политика Яндекса: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener">yandex.ru/legal/confidential</a>.</p>
+      <h2>4. Сервисы RuStore (Review SDK и App Update SDK)</h2>
+      <p>Для работы окна оценки приложения и проверки доступности обновлений используются официальные SDK платформы <strong>RuStore</strong>. Взаимодействие осуществляется непосредственно между приложением RuStore и серверами VK/RuStore; игровой прогресс разработчику не передаётся.</p>
+      <h2>5. Локальные уведомления</h2>
+      <p>Напоминания о восстановлении жизней, заполненной копилке и ежедневных подарках планируются локально на устройстве через Android WorkManager (без внешнего push-сервера). Вы можете отключить их в любой момент в Настройках игры или в системных настройках Android.</p>
+      <h2>6. Удаление данных и контакты</h2>
+      <p>Вы можете полностью удалить локальное сохранение кнопкой «Сбросить прогресс» в Настройках игры или удалив приложение. По любым вопросам, связанным с обработкой данных и запросами на удаление, обращайтесь на электронную почту: <a href="mailto:thepoisonapple@mail.ru">thepoisonapple@mail.ru</a>.</p>
+    </div>
+
+    <div id="en" class="hidden">
+      <div class="top">
+        <h1>Privacy Policy</h1>
+        <button class="lang-btn" onclick="setLang('ru')">Русский</button>
+      </div>
+      <div class="meta">App: Crystal Master (<code>ru.crystalmaster.game</code>) · Developer: Poison Apple · Updated: 2026-12-29</div>
+      <p>This privacy policy explains what data is processed when you use the Crystal Master mobile game, for what purposes, and how you can manage it.</p>
+      <h2>1. Game Progress (Local Storage)</h2>
+      <p>The game works offline and requires no account. Coins, gems, completed levels, trophies, in-game currency unlocks, and preferences are stored locally on your device until you reset progress or uninstall the app.</p>
+      <h2>2. Analytics &amp; Crash Diagnostics (Yandex AppMetrica)</h2>
+      <p>To improve level balance and stability, Crystal Master uses <strong>Yandex AppMetrica</strong>, which collects anonymized gameplay events (level start/win/fail, booster usage, ad interactions), crash/ANR diagnostics, and technical device identifiers. Retention and processing follow Yandex Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">yandex.com/legal/confidential</a>.</p>
+      <h2>3. Advertising (Yandex Mobile Ads / RSYA)</h2>
+      <p>The free version (rated <strong>12+</strong>) displays ads via <strong>Yandex Mobile Ads (RSYA)</strong>. Rewarded videos are strictly opt-in. Interstitial ads appear sparingly between finished levels only. The SDK may process your device Advertising ID and network metadata for ad delivery and fraud prevention.</p>
+      <h2>4. RuStore Services (Review &amp; App Update SDKs)</h2>
+      <p>Official <strong>RuStore</strong> SDKs are integrated to display in-app rating prompts and check for app updates directly via RuStore. No gameplay progress is transmitted by these SDKs.</p>
+      <h2>5. Local Notifications</h2>
+      <p>Reminders for full lives, full coin chest, and daily gifts are scheduled locally on your device via Android WorkManager (no remote push server). You can disable them anytime in in-game Settings or Android system settings.</p>
+      <h2>6. Data Control &amp; Contact</h2>
+      <p>You can erase all local progress anytime via "Reset progress" in Settings or by uninstalling the app. For privacy questions or deletion requests, contact: <a href="mailto:thepoisonapple@mail.ru">thepoisonapple@mail.ru</a>.</p>
+    </div>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.getElementById('ru').classList.toggle('hidden', lang !== 'ru');
+      document.getElementById('en').classList.toggle('hidden', lang !== 'en');
+    }
+  </script>
+</body>
+</html>
